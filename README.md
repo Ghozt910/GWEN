@@ -1,6 +1,8 @@
 # GWEN™
 
-**Gaming World Entertainment Network — by 1010b3rika.**
+**Gaming World Entertainment Network — by Ghozt910.**
+
+Developer-name refresh: **Ghozt910**. Existing release downloads may still show the earlier credit until replacement builds are published.
 
 A Windows interface for PlayStation and Xbox Remote Play, Cloud Play,
 controller support and Multi-view.
@@ -44,7 +46,7 @@ Native shortcuts do not override sign-in dialogs or embedded provider controls.
 
 ## Credits, licenses and source
 
-Developed by **1010b3rika**, with development assistance from **OpenAI Codex**.
+Developed by **Ghozt910**, with development assistance from **OpenAI Codex**.
 See [CREDITS.txt](CREDITS.txt) for upstream authors and acknowledgements.
 
 The custom application/launcher retains its existing **AGPL-3.0-only** license.
@@ -85,6 +87,6 @@ required startup checks are explained in PRIVACY-AND-UPDATES.txt.
 
 The release includes GWEN-Mobile-0.2.12-Complete-Xcode.zip. Build and sign it on
 your own Mac with Xcode. It preserves the mobile bundle identity and native 0.2.11
-engine, updates credits to 1010b3rika, and checks this repository for mobile updates.
+engine, updates credits to Ghozt910, and checks this repository for mobile updates.
 This is source for Xcode, not an App Store/TestFlight IPA; Apple compilation and
 device acceptance of this credit-only package have not been performed on this PC.
