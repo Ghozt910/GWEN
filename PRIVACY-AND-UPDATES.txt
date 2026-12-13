@@ -10,7 +10,7 @@ Windows DPAPI protects supported saved credentials for your Windows account.
 Copying those files does not transfer access to another Windows user or PC.
 Recordings, Reports and Backups are alongside the launcher.
 
-Updates > Check online now reads the official 1010b3rika/GWEN GitHub feed.
+Updates > Check online now reads the official Ghozt910/GWEN GitHub feed.
 Automatic daily checking is optional. Public packages use GWEN-PUBLIC;
 Developer-channel packages are rejected. Feeds and update manifests have
 pinned-key RSA signatures; payload sizes and SHA-256 hashes are verified.

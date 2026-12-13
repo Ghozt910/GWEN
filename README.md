@@ -9,7 +9,7 @@ controller support and Multi-view.
 
 ## Download
 
-[Official downloads and release notes](https://github.com/1010b3rika/GWEN/releases/latest)
+[Official downloads and release notes](https://github.com/Ghozt910/GWEN/releases/latest)
 
 - New installation: **GWEN-Setup-1.19.28-Windows-x64.exe**.
 - Read **HOW TO USE.txt** for setup, pairing, controller buttons and keyboard shortcuts.
