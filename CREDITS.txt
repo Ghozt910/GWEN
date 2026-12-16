@@ -2,6 +2,13 @@ GWEN™ — Credits & acknowledgements
 
 GWEN™ — Gaming World Entertainment Network. An independent gaming and entertainment project inspired by Gwen. Upstream protocol engines and libraries are credited below.
 
+Game colors and anniversary appearance
+PSbridge 1.11.3 contributors: selected-controller lighting, palette/surface calculations and read-only PS5 game/artwork helpers, ported into GWEN’s native Qt interface. GPL-3.0-or-later; original license and source notices are retained in licenses/PSbridge-1.11.3 and Source.
+
+PlayStation anniversary artwork
+Hardware-pattern wallpaper: Sony Interactive Entertainment. Original multicolor PlayStation logo: Sony / Manabu Sakamoto; original four fills retained in the theme selector. The source image and attribution URLs are preserved with the artwork notices. Sony trademarks/artwork remain the property of their owners; no endorsement is claimed.
+https://www.playstation.com/en-us/30th-anniversary/
+
 GWEN™ development
 Developed by Ghozt910 with development assistance from OpenAI Codex. Product direction, visual identity, custom interface and application integration: Ghozt910.
 
